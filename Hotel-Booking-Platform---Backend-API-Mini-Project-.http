@@ -1,0 +1,6 @@
+@Hotel_Booking_Platform___Backend_API_Mini_Project__HostAddress = http://localhost:5168
+
+GET {{Hotel_Booking_Platform___Backend_API_Mini_Project__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
